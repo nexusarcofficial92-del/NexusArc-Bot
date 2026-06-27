@@ -1,0 +1,19 @@
+{
+  "name": "discord-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "deploy": "node --loader ts-node/esm src/deploy-commands.ts",
+    "start": "node --loader ts-node/esm src/index.ts",
+    "deploy:js": "node src/deploy-commands.js",
+    "start:js": "node src/index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
